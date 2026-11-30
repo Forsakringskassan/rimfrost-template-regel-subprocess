@@ -2,6 +2,21 @@
 
 Changelog of rimfrost-template-regel-subprocess.
 
+## 1.3.0 (2026-11-30)
+
+### Features
+
+-  Bump dependencies ([9a22e](https://github.com/Forsakringskassan/rimfrost-template-regel-subprocess/commit/9a22e1cc80ba838) Lars Persson)  
+
+### Bug Fixes
+
+-  **deps**  update dependency se.fk.rimfrost.framework.process:rimfrost-framework-process to v2.2.0 ([49369](https://github.com/Forsakringskassan/rimfrost-template-regel-subprocess/commit/493699edbde9d62) renovate[bot])  
+
+### Dependency updates
+
+- update forsakringskassan/.github digest to 1c8b290 ([a6dfe](https://github.com/Forsakringskassan/rimfrost-template-regel-subprocess/commit/a6dfe062cc0f9c4) renovate[bot])  
+## rimfrost-1_3 (2026-11-19)
+
 ## 1.2.1 (2026-11-19)
 
 ### Bug Fixes
