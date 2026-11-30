@@ -66,6 +66,7 @@
     <property id="_1464FFA9-0110-4BD7-8624-0B9FBE7FA9A4" name="errorInfo" itemSubjectRef="_1862F301-8326-4940-AF4C-7E91B7630379" />
     <property id="_B97FEB7D-B1C1-42CB-B31B-C0EE383C4FC6" name="responseTimeout" itemSubjectRef="_9619EA7B-E00C-4ACD-A7C4-3AB437D1D6E9" />
     <property id="_9E0C1B2A-3D4F-4A5B-8C6D-7E8F9A0B1C2D" name="cancelledMessage" itemSubjectRef="regel-oul-cancelledType" />
+    <property id="_8C136E78-0E0B-4C37-8273-7118534DCBBC" name="handlaggningInstanceBaseUrl" itemSubjectRef="_9619EA7B-E00C-4ACD-A7C4-3AB437D1D6E9" />
     <laneSet id="_45AD130F-DA8A-4A09-981A-47E3EE893387" />
     <startEvent id="_379328FA-CA0D-4953-ADE7-E12791131023">
       <outgoing>_60151426-5F6C-4434-A79A-05D248DBEA83</outgoing>
@@ -167,28 +168,34 @@
       <incoming>_926FB142-39E8-4138-82CC-0F44D634A9CC</incoming>
       <incoming>_C386F286-5E3F-46E3-96BC-D1D5FD43798A</incoming>
       <outgoing>_8359D825-F55E-47C5-B671-C5CAD089FD92</outgoing>
-      <ioSpecification id="_7776EE3A-A222-4B47-A8C5-02B8EF71F53E">
-        <dataInput id="_187887D1-E067-4163-A886-638B533613A1" name="handlaggningId" drools:dtype="String" itemSubjectRef="_9619EA7B-E00C-4ACD-A7C4-3AB437D1D6E9" />
-        <dataInput id="_93D292CC-B7DB-44D2-9F72-5EDB316F3631" name="aktivitetId" drools:dtype="String" itemSubjectRef="_9619EA7B-E00C-4ACD-A7C4-3AB437D1D6E9" />
-        <dataOutput name="request" id="_8FE6F20D-5C9E-4152-9EEB-C8B19BD4BA68" drools:dtype="se.fk.rimfrost.framework.regel.RegelRequestMessagePayloadData" itemSubjectRef="template-regel-komplettering-requestsType" />
-        <inputSet id="_7F84D266-775A-4CB8-8EB6-0F45C92BE8F8">
-          <dataInputRefs>_187887D1-E067-4163-A886-638B533613A1</dataInputRefs>
-          <dataInputRefs>_93D292CC-B7DB-44D2-9F72-5EDB316F3631</dataInputRefs>
+      <ioSpecification id="_DA1F8052-E828-49CC-B716-07ADA474A387">
+        <dataInput id="_84AA8C58-B0AD-498A-89C7-85004224FA01" name="handlaggningId" drools:dtype="String" itemSubjectRef="_9619EA7B-E00C-4ACD-A7C4-3AB437D1D6E9" />
+        <dataInput id="_3F667C41-E50E-4E06-A849-B145D914E481" name="aktivitetId" drools:dtype="String" itemSubjectRef="_9619EA7B-E00C-4ACD-A7C4-3AB437D1D6E9" />
+        <dataInput id="_8CD81B6D-AEB8-4107-908B-DEFCC363F8E1" name="handlaggningInstanceBaseUrl" drools:dtype="String" itemSubjectRef="_9619EA7B-E00C-4ACD-A7C4-3AB437D1D6E9" />
+        <dataOutput name="request" id="_F352A5B3-D9CA-417E-8F40-145C8F9B842F" drools:dtype="se.fk.rimfrost.framework.regel.RegelRequestMessagePayloadData" itemSubjectRef="template-regel-komplettering-requestsType" />
+        <inputSet id="_038B956B-0FC7-4875-8090-9D7C89482270">
+          <dataInputRefs>_84AA8C58-B0AD-498A-89C7-85004224FA01</dataInputRefs>
+          <dataInputRefs>_3F667C41-E50E-4E06-A849-B145D914E481</dataInputRefs>
+          <dataInputRefs>_8CD81B6D-AEB8-4107-908B-DEFCC363F8E1</dataInputRefs>
         </inputSet>
-        <outputSet id="_010C9DE0-2A6D-4815-9EC7-32283518D75D">
-          <dataOutputRefs>_8FE6F20D-5C9E-4152-9EEB-C8B19BD4BA68</dataOutputRefs>
+        <outputSet id="_9D618B3C-C9C1-4722-AB90-A917182D4D71">
+          <dataOutputRefs>_F352A5B3-D9CA-417E-8F40-145C8F9B842F</dataOutputRefs>
         </outputSet>
       </ioSpecification>
-      <dataInputAssociation id="_873B2C09-D3DC-497D-BB04-905BDCD118A8">
+      <dataInputAssociation id="_D2344D1C-4C5D-46B7-B4DA-0C220FCE9984">
         <sourceRef>_5CC79038-3392-4F5A-A65D-DD237DD63B40</sourceRef>
-        <targetRef>_187887D1-E067-4163-A886-638B533613A1</targetRef>
+        <targetRef>_84AA8C58-B0AD-498A-89C7-85004224FA01</targetRef>
       </dataInputAssociation>
-      <dataInputAssociation id="_AAE09F5C-7D19-4489-9CDF-9CC04A0F92BB">
+      <dataInputAssociation id="_3D8AEC19-1F81-4F8F-BD61-3F3163192DE7">
         <sourceRef>_92D6EBF8-D629-4E8D-B6A1-4487862EFC1C</sourceRef>
-        <targetRef>_93D292CC-B7DB-44D2-9F72-5EDB316F3631</targetRef>
+        <targetRef>_3F667C41-E50E-4E06-A849-B145D914E481</targetRef>
       </dataInputAssociation>
-      <dataOutputAssociation id="_7395E780-9159-4D61-A52C-F465AD95023D">
-        <sourceRef>_8FE6F20D-5C9E-4152-9EEB-C8B19BD4BA68</sourceRef>
+      <dataInputAssociation id="_1293952F-3433-4D2E-8D91-F089C3602004">
+        <sourceRef>_8C136E78-0E0B-4C37-8273-7118534DCBBC</sourceRef>
+        <targetRef>_8CD81B6D-AEB8-4107-908B-DEFCC363F8E1</targetRef>
+      </dataInputAssociation>
+      <dataOutputAssociation id="_4043A16B-75F6-434F-A130-7533A09BE551">
+        <sourceRef>_F352A5B3-D9CA-417E-8F40-145C8F9B842F</sourceRef>
         <targetRef>_0F7920A7-5B2A-4EBC-B04E-F5F403ECB929</targetRef>
       </dataOutputAssociation>
     </serviceTask>
